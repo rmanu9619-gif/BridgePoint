@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        BridgePoint - Community Resource Hub
+        Resource Directory Page (directory.html)
+        TSA Webmaster Project
+
+        This page satisfies the TSA requirement:
+        "an interactive directory of community resources
+        that allows users to search and filter"
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search and filter community resources including education, wellness, food assistance, and youth programs.">
+    <title>Resource Directory - BridgePoint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================ -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                Bridge<span>Point</span>
+            </a>
+
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html" class="active">Resources</a></li>
+                <li><a href="highlights.html">Highlights</a></li>
+                <li><a href="submit.html">Submit</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         PAGE HEADER
+         ============================================ -->
+    <header class="hero" style="min-height: 30vh;" role="banner">
+        <div class="hero-content">
+            <h1>Resource Directory</h1>
+            <p>Find the community resources and support services you need</p>
+        </div>
+    </header>
+
+    <!-- ============================================
+         MAIN CONTENT
+         ============================================ -->
+    <main id="main-content">
+        <section class="section" aria-labelledby="directory-heading">
+
+            <!-- ============================================
+                 SEARCH AND FILTER SECTION
+                 This is the interactive part that allows
+                 users to search and filter resources
+                 ============================================ -->
+            <div class="search-filters" role="search" aria-label="Search and filter resources">
+
+                <!-- Search Box -->
+                <div class="search-box">
+                    <label for="searchInput" class="hidden">Search resources</label>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by name or description..."
+                        aria-label="Search resources by name or description"
+                    >
+                    <button id="searchBtn" class="btn btn-accent" aria-label="Search">
+                        Search
+                    </button>
+                </div>
+
+                <!-- Filter Dropdowns with Checkboxes (Multi-Select) -->
+                <div class="filter-group">
+                    <!-- Category Filter Dropdown -->
+                    <div class="filter-dropdown-wrapper">
+                        <label>Category</label>
+                        <div class="filter-dropdown" id="categoryDropdown">
+                            <button type="button" class="dropdown-toggle" aria-expanded="false" aria-haspopup="listbox">
+                                <span class="dropdown-text">All Categories</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-menu" id="categoryFilter" role="listbox">
+                                <label class="dropdown-item">
+                                    <input type="checkbox" value="Education"> Education
+                                </label>
+                                <label class="dropdown-item">
+                                    <input type="checkbox" value="Wellness"> Wellness
+                                </label>
+                                <label class="dropdown-item">
+                                    <input type="checkbox" value="Food"> Food
+                                </label>
+                                <label class="dropdown-item">
+                                    <input type="checkbox" value="Events"> Events
+                                </label>
+                                <label class="dropdown-item">
+                                    <input type="checkbox" value="Youth"> Youth
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Audience Filter Dropdown -->
+                    <div class="filter-dropdown-wrapper">
+                        <label>Audience</label>
+                        <div class="filter-dropdown" id="audienceDropdown">
+                            <button type="button" class="dropdown-toggle" aria-expanded="false" aria-haspopup="listbox">
+                                <span class="dropdown-text">All Audiences</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="dropdown-menu" id="audienceFilter" role="listbox">
+                                <label class="dropdown-item">
+                                    <input type="checkbox" value="Students"> Students
+                                </label>
+                                <label class="dropdown-item">
+                                    <input type="checkbox" value="Families"> Families
+                                </label>
+                                <label class="dropdown-item">
+                                    <input type="checkbox" value="Community"> Community
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Count -->
+            <p id="resultsCount" class="results-count" aria-live="polite">
+                Showing all resources
+            </p>
+
+            <!-- ============================================
+                 RESOURCE CARDS CONTAINER
+                 Cards are dynamically generated by JavaScript
+                 based on the resources array in script.js
+                 ============================================ -->
+            <div id="resourcesContainer" class="cards-grid" role="list" aria-label="Resource listings">
+                <!-- Resource cards are rendered here by script.js -->
+                <!-- If JavaScript is disabled, show a message -->
+                <noscript>
+                    <div class="no-results">
+                        <h3>JavaScript Required</h3>
+                        <p>Please enable JavaScript to view and filter resources.</p>
+                    </div>
+                </noscript>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer" role="contentinfo">
+        <p>BridgePoint - Community Resource Hub</p>
+        <p>A TSA Webmaster Project</p>
+        <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

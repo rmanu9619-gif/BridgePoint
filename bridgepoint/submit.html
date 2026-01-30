@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        BridgePoint - Community Resource Hub
+        Submit Resource Page (submit.html)
+        TSA Webmaster Project
+
+        This page satisfies the TSA requirement:
+        "a form that users can submit to indicate
+        new resources"
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Submit a new community resource to the BridgePoint directory. Help us grow our collection of local support services.">
+    <title>Submit a Resource - BridgePoint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================ -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                Bridge<span>Point</span>
+            </a>
+
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Resources</a></li>
+                <li><a href="highlights.html">Highlights</a></li>
+                <li><a href="submit.html" class="active">Submit</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         PAGE HEADER
+         ============================================ -->
+    <header class="hero" style="min-height: 30vh;" role="banner">
+        <div class="hero-content">
+            <h1>Submit a Resource</h1>
+            <p>Help grow our community directory</p>
+        </div>
+    </header>
+
+    <!-- ============================================
+         MAIN CONTENT
+         ============================================ -->
+    <main id="main-content">
+        <section class="section" aria-labelledby="form-heading">
+
+            <div class="section-title">
+                <h2 id="form-heading">Share a Resource</h2>
+                <p>Know of a great community resource? Tell us about it!</p>
+            </div>
+
+            <!-- ============================================
+                 RESOURCE SUBMISSION FORM
+                 Contains all required fields:
+                 - Resource Name
+                 - Category (dropdown)
+                 - Audience (dropdown)
+                 - Description
+                 - Contact Information
+
+                 JavaScript handles:
+                 - Form validation
+                 - Preventing page refresh
+                 - Showing success message
+                 - Adding resource temporarily to directory
+                 ============================================ -->
+            <div class="form-container">
+
+                <!-- Success Message (shown after submission) -->
+                <div id="successMessage" class="success-message" role="alert">
+                    <h3>Thank You!</h3>
+                    <p>Your resource has been submitted successfully. Your submission will be reviewed by our team, and if approved, it will appear in the directory.</p>
+                    <p><a href="directory.html">View the Directory</a> to explore existing resources.</p>
+                </div>
+
+                <!-- Disclaimer Notice -->
+                <div class="form-disclaimer">
+                    <strong>Note:</strong> All submissions are reviewed by our team. If approved, your resource will be added to the directory. This helps ensure all information is accurate and appropriate for our community.
+                </div>
+
+                <!-- Submission Form -->
+                <form id="resourceForm" novalidate>
+
+                    <!-- Resource Name Field -->
+                    <div class="form-group">
+                        <label for="resourceName">
+                            Resource Name <span class="required">*</span>
+                        </label>
+                        <input
+                            type="text"
+                            id="resourceName"
+                            name="resourceName"
+                            placeholder="e.g., Community Library Programs"
+                            required
+                            aria-required="true"
+                        >
+                    </div>
+
+                    <!-- Category Dropdown -->
+                    <div class="form-group">
+                        <label for="resourceCategory">
+                            Category <span class="required">*</span>
+                        </label>
+                        <select
+                            id="resourceCategory"
+                            name="resourceCategory"
+                            required
+                            aria-required="true"
+                        >
+                            <option value="">Select a category...</option>
+                            <option value="Education">Education</option>
+                            <option value="Wellness">Wellness</option>
+                            <option value="Food">Food</option>
+                            <option value="Events">Events</option>
+                            <option value="Youth">Youth</option>
+                        </select>
+                    </div>
+
+                    <!-- Audience Dropdown -->
+                    <div class="form-group">
+                        <label for="resourceAudience">
+                            Audience <span class="required">*</span>
+                        </label>
+                        <select
+                            id="resourceAudience"
+                            name="resourceAudience"
+                            required
+                            aria-required="true"
+                        >
+                            <option value="">Select an audience...</option>
+                            <option value="Students">Students</option>
+                            <option value="Families">Families</option>
+                            <option value="Community">Community</option>
+                        </select>
+                    </div>
+
+                    <!-- Description Textarea -->
+                    <div class="form-group">
+                        <label for="resourceDescription">
+                            Description <span class="required">*</span>
+                        </label>
+                        <textarea
+                            id="resourceDescription"
+                            name="resourceDescription"
+                            placeholder="Describe the resource, what it offers, when it's available, etc."
+                            required
+                            aria-required="true"
+                        ></textarea>
+                    </div>
+
+                    <!-- Contact Information Field -->
+                    <div class="form-group">
+                        <label for="contactInfo">
+                            Contact Information
+                        </label>
+                        <input
+                            type="text"
+                            id="contactInfo"
+                            name="contactInfo"
+                            placeholder="Phone, email, or website (optional)"
+                        >
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-accent" style="width: 100%;">
+                        Submit Resource
+                    </button>
+
+                </form>
+            </div>
+
+        </section>
+
+        <!-- Guidelines Section -->
+        <section class="section animate-on-scroll" aria-labelledby="guidelines-heading">
+            <div class="section-title">
+                <h2 id="guidelines-heading">Submission Guidelines</h2>
+                <p>Help us maintain quality resources</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">✅</div>
+                    <h3>Appropriate Resources</h3>
+                    <ul style="text-align: left; list-style-position: inside;">
+                        <li>Educational programs</li>
+                        <li>Health & wellness services</li>
+                        <li>Food assistance programs</li>
+                        <li>Youth activities</li>
+                        <li>Community events</li>
+                    </ul>
+                </div>
+
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">ℹ️</div>
+                    <h3>What to Include</h3>
+                    <ul style="text-align: left; list-style-position: inside;">
+                        <li>Clear, descriptive name</li>
+                        <li>What the resource offers</li>
+                        <li>Who it's for</li>
+                        <li>When it's available</li>
+                        <li>How to access it</li>
+                    </ul>
+                </div>
+
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">⏱️</div>
+                    <h3>Review Process</h3>
+                    <p>All submissions are reviewed by our team to verify accuracy. Approved resources will be added to the main directory. This typically takes 1-2 business days.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer" role="contentinfo">
+        <p>BridgePoint - Community Resource Hub</p>
+        <p>A TSA Webmaster Project</p>
+        <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

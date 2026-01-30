@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        BridgePoint - Community Resource Hub
+        Highlights Page (highlights.html)
+        TSA Webmaster Project
+
+        This page satisfies the TSA requirement:
+        "a highlight section that spotlights at least
+        three of the community resources"
+
+        Featured Resources:
+        - 2 Student-focused resources
+        - 1 Community-wide resource
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover our featured community resources including tutoring, mental health support, and food assistance programs.">
+    <title>Featured Resources - BridgePoint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================ -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                Bridge<span>Point</span>
+            </a>
+
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Resources</a></li>
+                <li><a href="highlights.html" class="active">Highlights</a></li>
+                <li><a href="submit.html">Submit</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         PAGE HEADER
+         ============================================ -->
+    <header class="hero" style="min-height: 30vh;" role="banner">
+        <div class="hero-content">
+            <h1>Featured Resources</h1>
+            <p>Spotlight on our most impactful community programs</p>
+        </div>
+    </header>
+
+    <!-- ============================================
+         MAIN CONTENT
+         ============================================ -->
+    <main id="main-content">
+
+        <!-- Introduction Section -->
+        <section class="section" aria-labelledby="intro-heading">
+            <div class="section-title">
+                <h2 id="intro-heading">Our Top Picks</h2>
+                <p>These carefully selected resources represent the best our community has to offer. Each program has been recognized for its positive impact on students and families.</p>
+            </div>
+        </section>
+
+        <!-- ============================================
+             FEATURED RESOURCES SECTION
+             Displays 3 featured resources:
+             - 2 Student-focused (Youth Tutoring Center,
+               Teen Mental Health Support)
+             - 1 Community-wide (Community Food Bank)
+
+             Cards are dynamically loaded from the same
+             resources array used in the directory.
+             ============================================ -->
+        <section class="section" aria-labelledby="featured-heading">
+            <h2 id="featured-heading" class="hidden">Featured Resource Cards</h2>
+
+            <!-- Featured resource cards container -->
+            <div id="featuredContainer" class="cards-grid" role="list" aria-label="Featured resources">
+                <!-- Cards are rendered here by script.js renderFeaturedResources() -->
+                <noscript>
+                    <div class="no-results">
+                        <h3>JavaScript Required</h3>
+                        <p>Please enable JavaScript to view featured resources.</p>
+                    </div>
+                </noscript>
+            </div>
+        </section>
+
+        <!-- Why These Resources Section -->
+        <section class="section animate-on-scroll" aria-labelledby="why-heading">
+            <div class="section-title">
+                <h2 id="why-heading">Why These Resources?</h2>
+                <p>Learn what makes these programs stand out</p>
+            </div>
+
+            <div class="info-grid">
+                <!-- Youth Tutoring Center Highlight -->
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">📚</div>
+                    <h3>Youth Tutoring Center</h3>
+                    <p><strong>For Students:</strong> Free academic support in all subjects. Over 500 students have improved their grades through this program. Certified teachers and college mentors provide personalized attention.</p>
+                </div>
+
+                <!-- Teen Mental Health Support Highlight -->
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">💚</div>
+                    <h3>Teen Mental Health Support</h3>
+                    <p><strong>For Students:</strong> Confidential counseling designed specifically for teens. No stigma, no judgment—just support when you need it most. Available to all students ages 13-19.</p>
+                </div>
+
+                <!-- Community Food Bank Highlight -->
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">🍎</div>
+                    <h3>Community Food Bank</h3>
+                    <p><strong>For Everyone:</strong> No family should go hungry. This program provides nutritious food to hundreds of families each week. Fresh produce, pantry staples, and prepared meals available.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Statistics Section -->
+        <section class="section animate-on-scroll" aria-labelledby="impact-heading">
+            <div class="section-title">
+                <h2 id="impact-heading">Community Impact</h2>
+                <p>The difference these programs make</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="icon">👨‍🎓</div>
+                    <h3>500+</h3>
+                    <p>Students Tutored Annually</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🧠</div>
+                    <h3>200+</h3>
+                    <p>Teens Supported</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🥗</div>
+                    <h3>1,000+</h3>
+                    <p>Families Fed Monthly</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="section animate-on-scroll" aria-labelledby="cta-heading">
+            <div class="info-card text-center">
+                <h2 id="cta-heading">Explore More Resources</h2>
+                <p>Our featured resources are just the beginning. Visit our full directory to discover all the support available in our community.</p>
+                <a href="directory.html" class="btn btn-accent mt-2">Browse All Resources</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer" role="contentinfo">
+        <p>BridgePoint - Community Resource Hub</p>
+        <p>A TSA Webmaster Project</p>
+        <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

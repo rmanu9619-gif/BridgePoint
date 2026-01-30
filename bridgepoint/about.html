@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        BridgePoint - Community Resource Hub
+        About Page (about.html)
+        TSA Webmaster Project
+
+        This page satisfies the TSA requirement:
+        "additional content to enhance the
+        community resource hub"
+
+        Includes:
+        - What BridgePoint is
+        - How to use the site
+        - Community events preview
+        - Emergency resources
+        - Accessibility statement
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about BridgePoint, how to use our community resource hub, and find quick-help emergency resources.">
+    <title>About BridgePoint - Community Resource Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================ -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                Bridge<span>Point</span>
+            </a>
+
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Resources</a></li>
+                <li><a href="highlights.html">Highlights</a></li>
+                <li><a href="submit.html">Submit</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         PAGE HEADER
+         ============================================ -->
+    <header class="hero" style="min-height: 30vh;" role="banner">
+        <div class="hero-content">
+            <h1>About BridgePoint</h1>
+            <p>Connecting our community, one resource at a time</p>
+        </div>
+    </header>
+
+    <!-- ============================================
+         MAIN CONTENT
+         ============================================ -->
+    <main id="main-content">
+
+        <!-- What is BridgePoint Section -->
+        <section class="section" aria-labelledby="what-heading">
+            <div class="section-title">
+                <h2 id="what-heading">What is BridgePoint?</h2>
+            </div>
+
+            <div class="info-card">
+                <p>BridgePoint is a community resource hub designed to connect students and families with local support services, programs, and opportunities. Our mission is to make it easy for everyone in our community to find the help they need.</p>
+
+                <p class="mt-2">Whether you're looking for academic tutoring, mental health support, food assistance, or community events, BridgePoint brings all these resources together in one easy-to-use platform.</p>
+
+                <p class="mt-2"><strong>Who We Help:</strong></p>
+                <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                    <li><strong>Students</strong> - Find tutoring, mentorship, college prep, and youth programs</li>
+                    <li><strong>Families</strong> - Access parenting resources, family activities, and support services</li>
+                    <li><strong>Community Members</strong> - Discover events, volunteer opportunities, and assistance programs</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- How to Use the Site Section -->
+        <section class="section animate-on-scroll" aria-labelledby="howto-heading">
+            <div class="section-title">
+                <h2 id="howto-heading">How to Use This Site</h2>
+                <p>Get the most out of BridgePoint</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">🏠</div>
+                    <h3>Home Page</h3>
+                    <p>Start here for an overview of BridgePoint and quick access to featured resources.</p>
+                </div>
+
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">📂</div>
+                    <h3>Resource Directory</h3>
+                    <p>Search and filter all available resources by category (Education, Wellness, Food, etc.) or audience (Students, Families, Community).</p>
+                </div>
+
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">⭐</div>
+                    <h3>Highlights</h3>
+                    <p>Explore our featured resources—programs that have made a significant impact in our community.</p>
+                </div>
+
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">📝</div>
+                    <h3>Submit a Resource</h3>
+                    <p>Know of a great resource we're missing? Submit it for review and help our directory grow!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Events Preview Section -->
+        <section class="section animate-on-scroll" aria-labelledby="events-heading">
+            <div class="section-title">
+                <h2 id="events-heading">Upcoming Community Events</h2>
+                <p>Mark your calendar for these community gatherings</p>
+            </div>
+
+            <div class="events-grid">
+                <div class="event-card animate-on-scroll">
+                    <span class="event-date">First Saturday of Each Month</span>
+                    <h4>Community Food Distribution</h4>
+                    <p>Free groceries for families in need. Community Center, 9 AM - 1 PM.</p>
+                </div>
+
+                <div class="event-card animate-on-scroll">
+                    <span class="event-date">Every Wednesday</span>
+                    <h4>Family Wellness Night</h4>
+                    <p>Yoga, meditation, and wellness activities for the whole family. 6-8 PM.</p>
+                </div>
+
+                <div class="event-card animate-on-scroll">
+                    <span class="event-date">Summer Fridays</span>
+                    <h4>Outdoor Movie Nights</h4>
+                    <p>Free family-friendly movies under the stars. Bring blankets! Movies start at sunset.</p>
+                </div>
+
+                <div class="event-card animate-on-scroll">
+                    <span class="event-date">Annual - August</span>
+                    <h4>Community Festival</h4>
+                    <p>Our biggest event! Music, food, activities, and a resource fair. Free admission for all.</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-3">
+                <a href="directory.html" class="btn btn-accent">View All Events in Directory</a>
+            </div>
+        </section>
+
+        <!-- Emergency Resources Section -->
+        <section class="section animate-on-scroll" aria-labelledby="emergency-heading">
+            <div class="section-title">
+                <h2 id="emergency-heading">Quick Help - Emergency Resources</h2>
+                <p>Need immediate assistance? Here are important numbers to know.</p>
+            </div>
+
+            <div class="emergency-section">
+                <h3>Crisis Hotlines & Emergency Contacts</h3>
+                <ul class="emergency-list">
+                    <li>
+                        <strong>Emergency Services:</strong> 911
+                    </li>
+                    <li>
+                        <strong>National Suicide Prevention Lifeline:</strong> 988
+                    </li>
+                    <li>
+                        <strong>Crisis Text Line:</strong> Text HOME to 741741
+                    </li>
+                    <li>
+                        <strong>National Domestic Violence Hotline:</strong> 1-800-799-7233
+                    </li>
+                    <li>
+                        <strong>SAMHSA Mental Health Helpline:</strong> 1-800-662-4357
+                    </li>
+                    <li>
+                        <strong>Childhelp National Child Abuse Hotline:</strong> 1-800-422-4453
+                    </li>
+                </ul>
+                <p class="mt-2"><em>If you or someone you know is in immediate danger, please call 911.</em></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer" role="contentinfo">
+        <p>BridgePoint - Community Resource Hub</p>
+        <p>A TSA Webmaster Project</p>
+        <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

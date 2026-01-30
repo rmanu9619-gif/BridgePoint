@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        BridgePoint - Community Resource Hub
+        Home Page (index.html)
+        TSA Webmaster Project
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BridgePoint connects students and families to trusted local resources, programs, and support services.">
+    <title>BridgePoint - Community Resource Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         Links to all 5 pages of the site
+         ============================================ -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <!-- Site logo/name -->
+            <a href="index.html" class="nav-logo">
+                Bridge<span>Point</span>
+            </a>
+
+            <!-- Mobile menu button (hamburger) -->
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <!-- Navigation links -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="directory.html">Resources</a></li>
+                <li><a href="highlights.html">Highlights</a></li>
+                <li><a href="submit.html">Submit</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         PARALLAX HERO SECTION
+         Main introduction with animated bridge
+         ============================================ -->
+    <header class="parallax-hero" role="banner">
+        <!-- Sky background -->
+        <div class="parallax-bg"></div>
+
+        <!-- Clouds -->
+        <div class="clouds-layer">
+            <div class="cloud cloud-1"></div>
+            <div class="cloud cloud-2"></div>
+            <div class="cloud cloud-3"></div>
+            <div class="cloud cloud-4"></div>
+            <div class="cloud cloud-5"></div>
+            <div class="cloud cloud-6"></div>
+            <div class="cloud cloud-7"></div>
+            <div class="cloud cloud-8"></div>
+        </div>
+
+        <!-- Golden Gate Style Bridge -->
+        <div class="bridge-scene">
+            <!-- Left Tower -->
+            <div class="gg-tower tower-left-side">
+                <div class="tower-top-beam"></div>
+                <div class="tower-column"></div>
+                <div class="tower-column"></div>
+                <div class="tower-crossbeam top"></div>
+                <div class="tower-crossbeam middle"></div>
+                <div class="tower-crossbeam bottom"></div>
+                <div class="tower-base-structure"></div>
+            </div>
+
+            <!-- Right Tower -->
+            <div class="gg-tower tower-right-side">
+                <div class="tower-top-beam"></div>
+                <div class="tower-column"></div>
+                <div class="tower-column"></div>
+                <div class="tower-crossbeam top"></div>
+                <div class="tower-crossbeam middle"></div>
+                <div class="tower-crossbeam bottom"></div>
+                <div class="tower-base-structure"></div>
+            </div>
+
+            <!-- Bridge Deck - Left Half (with attached cables) -->
+            <div class="bridge-deck deck-left" id="bridgeLeft">
+                <svg class="deck-cables" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <!-- Main catenary cable from tower (left) down to center (right) -->
+                    <path class="cable-main" d="M0 95 Q25 40, 50 15 Q75 5, 100 0"/>
+                    <!-- Vertical suspender cables -->
+                    <line class="cable-vertical" x1="0" y1="95" x2="0" y2="100"/>
+                    <line class="cable-vertical" x1="8" y1="78" x2="8" y2="100"/>
+                    <line class="cable-vertical" x1="16" y1="62" x2="16" y2="100"/>
+                    <line class="cable-vertical" x1="24" y1="48" x2="24" y2="100"/>
+                    <line class="cable-vertical" x1="32" y1="36" x2="32" y2="100"/>
+                    <line class="cable-vertical" x1="40" y1="26" x2="40" y2="100"/>
+                    <line class="cable-vertical" x1="48" y1="18" x2="48" y2="100"/>
+                    <line class="cable-vertical" x1="56" y1="12" x2="56" y2="100"/>
+                    <line class="cable-vertical" x1="64" y1="8" x2="64" y2="100"/>
+                    <line class="cable-vertical" x1="72" y1="5" x2="72" y2="100"/>
+                    <line class="cable-vertical" x1="80" y1="3" x2="80" y2="100"/>
+                    <line class="cable-vertical" x1="88" y1="1.5" x2="88" y2="100"/>
+                    <line class="cable-vertical" x1="96" y1="0.5" x2="96" y2="100"/>
+                </svg>
+                <div class="deck-structure">
+                    <div class="deck-rail-top"></div>
+                    <div class="deck-road"></div>
+                    <div class="deck-rail-bottom"></div>
+                </div>
+            </div>
+
+            <!-- Bridge Deck - Right Half (with attached cables) -->
+            <div class="bridge-deck deck-right" id="bridgeRight">
+                <svg class="deck-cables" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <!-- Main catenary cable from center (left) up to tower (right) -->
+                    <path class="cable-main" d="M0 0 Q25 5, 50 15 Q75 40, 100 95"/>
+                    <!-- Vertical suspender cables -->
+                    <line class="cable-vertical" x1="4" y1="0.5" x2="4" y2="100"/>
+                    <line class="cable-vertical" x1="12" y1="1.5" x2="12" y2="100"/>
+                    <line class="cable-vertical" x1="20" y1="3" x2="20" y2="100"/>
+                    <line class="cable-vertical" x1="28" y1="5" x2="28" y2="100"/>
+                    <line class="cable-vertical" x1="36" y1="8" x2="36" y2="100"/>
+                    <line class="cable-vertical" x1="44" y1="12" x2="44" y2="100"/>
+                    <line class="cable-vertical" x1="52" y1="18" x2="52" y2="100"/>
+                    <line class="cable-vertical" x1="60" y1="26" x2="60" y2="100"/>
+                    <line class="cable-vertical" x1="68" y1="36" x2="68" y2="100"/>
+                    <line class="cable-vertical" x1="76" y1="48" x2="76" y2="100"/>
+                    <line class="cable-vertical" x1="84" y1="62" x2="84" y2="100"/>
+                    <line class="cable-vertical" x1="92" y1="78" x2="92" y2="100"/>
+                    <line class="cable-vertical" x1="100" y1="95" x2="100" y2="100"/>
+                </svg>
+                <div class="deck-structure">
+                    <div class="deck-rail-top"></div>
+                    <div class="deck-road"></div>
+                    <div class="deck-rail-bottom"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Water reflection -->
+        <div class="water-layer"></div>
+
+        <!-- Hero content (on top) -->
+        <div class="hero-content">
+            <h1>Bridge<span>Point</span></h1>
+            <p>Connecting students and families to trusted local resources, programs, and support services.</p>
+
+            <!-- Call-to-action buttons -->
+            <div class="hero-buttons">
+                <a href="directory.html" class="btn btn-accent">Explore Resources</a>
+                <a href="submit.html" class="btn btn-primary">Submit a Resource</a>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- ============================================
+         MAIN CONTENT
+         ============================================ -->
+    <main id="main-content">
+
+        <!-- Featured Resources Preview Section -->
+        <section class="section" aria-labelledby="featured-heading">
+            <div class="section-title">
+                <h2 id="featured-heading">Featured Resources</h2>
+                <p>Discover some of our most popular community resources</p>
+            </div>
+
+            <!-- Resource cards will be dynamically inserted here by JavaScript -->
+            <div id="previewContainer" class="cards-grid">
+                <!-- Cards are rendered by script.js -->
+            </div>
+
+            <!-- Link to see all featured resources -->
+            <div class="text-center mt-3">
+                <a href="highlights.html" class="btn btn-accent">View All Featured Resources</a>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="section animate-on-scroll" aria-labelledby="how-it-works-heading">
+            <div class="section-title">
+                <h2 id="how-it-works-heading">How BridgePoint Works</h2>
+                <p>Three simple steps to find the help you need</p>
+            </div>
+
+            <div class="info-grid">
+                <!-- Step 1 -->
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">🔍</div>
+                    <h3>Search & Filter</h3>
+                    <p>Browse our directory of resources. Filter by category or audience to find exactly what you need.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">📋</div>
+                    <h3>Get Details</h3>
+                    <p>View detailed information about each resource including descriptions, contact info, and schedules.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="info-card animate-on-scroll">
+                    <div class="icon pulse-hover">🤝</div>
+                    <h3>Connect</h3>
+                    <p>Reach out to the resources that match your needs and get the support you deserve.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="section animate-on-scroll" aria-labelledby="cta-heading">
+            <div class="info-card text-center">
+                <h2 id="cta-heading">Know a Great Resource?</h2>
+                <p>Help us grow our directory by submitting resources that have helped you or your family.</p>
+                <a href="submit.html" class="btn btn-accent mt-2">Submit a Resource</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         Project credits
+         ============================================ -->
+    <footer class="footer" role="contentinfo">
+        <p>BridgePoint - Community Resource Hub</p>
+        <p>A TSA Webmaster Project</p>
+        <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript file - loaded at end for better performance -->
+    <script src="script.js"></script>
+</body>
+</html>
